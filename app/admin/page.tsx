@@ -1,6 +1,7 @@
 "use client";
 
-import { useCallback, useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import Link from "next/link";
 import Image from "next/image";
 import { AnimatePresence, motion } from "framer-motion";
 import { Eye, EyeOff, ImagePlus, Lock, LogOut, Plus, Trash2, Loader2, Check, ArrowLeft } from "lucide-react";
@@ -151,7 +152,7 @@ function Login({ onSuccess }: { onSuccess: () => void }) {
           {busy ? <Loader2 className="adm-spin" size={18} /> : null}
           {busy ? "Checking…" : "Log in"}
         </button>
-        <a className="adm-back" href="/"><ArrowLeft size={14} /> Back to website</a>
+        <Link className="adm-back" href="/"><ArrowLeft size={14} /> Back to website</Link>
       </form>
     </motion.div>
   );
@@ -174,18 +175,13 @@ function Dashboard({
   const [category, setCategory] = useState<Category>("web");
   const [link, setLink] = useState("");
   const [file, setFile] = useState<File | null>(null);
-  const [preview, setPreview] = useState("");
   const [drag, setDrag] = useState(false);
   const [busy, setBusy] = useState(false);
   const [deleting, setDeleting] = useState<string | null>(null);
   const inputRef = useRef<HTMLInputElement>(null);
 
-  useEffect(() => {
-    if (!file) return setPreview("");
-    const url = URL.createObjectURL(file);
-    setPreview(url);
-    return () => URL.revokeObjectURL(url);
-  }, [file]);
+  const preview = useMemo(() => (file ? URL.createObjectURL(file) : ""), [file]);
+  useEffect(() => () => { if (preview) URL.revokeObjectURL(preview); }, [preview]);
 
   const pick = (f?: File | null) => {
     if (!f) return;
@@ -247,7 +243,7 @@ function Dashboard({
           <p className="adm-muted">Add a project and it appears in the Projects section of your website.</p>
         </div>
         <div className="adm-head-actions">
-          <a className="adm-ghost" href="/#projects"><ArrowLeft size={15} /> View website</a>
+          <Link className="adm-ghost" href="/#projects"><ArrowLeft size={15} /> View website</Link>
           <button className="adm-ghost" onClick={onLogout}><LogOut size={15} /> Log out</button>
         </div>
       </header>

@@ -8,7 +8,7 @@ import type { CustomProject } from "./types";
  *  - If BLOB_READ_WRITE_TOKEN is set (Vercel Blob)  -> saved in Vercel Blob (works on Vercel).
  *  - Otherwise                                      -> saved on disk in ./data (works on your PC / VPS).
  */
-const useBlob = () => Boolean(process.env.BLOB_READ_WRITE_TOKEN);
+const blobEnabled = () => Boolean(process.env.BLOB_READ_WRITE_TOKEN);
 const DATA_DIR = process.env.DATA_DIR || path.join(process.cwd(), "data");
 const DB_FILE = path.join(DATA_DIR, "projects.json");
 const UPLOAD_DIR = path.join(DATA_DIR, "uploads");
@@ -23,7 +23,7 @@ async function readDisk(): Promise<CustomProject[]> {
 
 export async function listProjects(): Promise<CustomProject[]> {
   let items: CustomProject[] = [];
-  if (useBlob()) {
+  if (blobEnabled()) {
     const { blobs } = await list({ prefix: "portfolio/projects/" });
     const loaded = await Promise.all(
       blobs.map(async (b) => {
@@ -49,7 +49,7 @@ export async function addProject(
   const id = `${Date.now().toString(36)}${Math.random().toString(36).slice(2, 7)}`;
   const createdAt = Date.now();
 
-  if (useBlob()) {
+  if (blobEnabled()) {
     const img = await put(`portfolio/images/${id}.webp`, image, {
       access: "public",
       contentType: "image/webp",
@@ -76,7 +76,7 @@ export async function addProject(
 export async function removeProject(id: string): Promise<boolean> {
   if (!/^[a-z0-9]+$/i.test(id)) return false;
 
-  if (useBlob()) {
+  if (blobEnabled()) {
     const { blobs } = await list({ prefix: `portfolio/` });
     const urls = blobs
       .filter((b) => b.pathname === `portfolio/projects/${id}.json` || b.pathname === `portfolio/images/${id}.webp`)

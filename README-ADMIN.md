@@ -18,3 +18,12 @@ Create a file `.env.local` next to package.json:
     npm install
     npm run dev      # development
     npm run build && npm start   # production
+
+## Chatbot
+The chat bubble (bottom-right) works out of the box with built-in answers about your services and contact details.
+For smarter AI replies, add to `.env.local` (or your hosting dashboard):
+
+    ANTHROPIC_API_KEY=your-key
+    # optional: ANTHROPIC_MODEL=claude-haiku-5-5
+
+Edit the company facts and basic answers in `app/lib/knowledge.ts`.

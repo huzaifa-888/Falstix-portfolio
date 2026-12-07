@@ -1,44 +1,76 @@
 "use client";
-
 import { useEffect, useState } from "react";
-import Navbar from "@/components/Navbar";
-// baqi imports (Hero, Services, etc.) jaise pehle the
+import Image from "next/image";
+import { Menu, X } from "lucide-react";
 
-const sections = ["home", "services", "team", "projects", "about", "contact"];
+const links = [
+  { id: "services", label: "Services" },
+  { id: "projects", label: "Projects" },
+  { id: "team", label: "Team" },
+  { id: "about", label: "About" },
+];
+const ids = ["home", ...links.map((l) => l.id), "contact"];
 
-export default function Page() {
-  const [activePage, setActivePage] = useState("home");
+export default function Navbar() {
+  const [solid, setSolid] = useState(false);
+  const [open, setOpen] = useState(false);
+  const [active, setActive] = useState("home");
 
-  const handleNavigate = (page: string) => {
-    setActivePage(page);
-    document.getElementById(page)?.scrollIntoView({ behavior: "smooth" });
-  };
-
-  // Scroll karte waqt active link update ho
   useEffect(() => {
-    const observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) setActivePage(entry.target.id);
-        });
-      },
-      { rootMargin: "-40% 0px -55% 0px" }
-    );
-    sections.forEach((id) => {
-      const el = document.getElementById(id);
-      if (el) observer.observe(el);
-    });
-    return () => observer.disconnect();
+    const onScroll = () => setSolid(window.scrollY > 24);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
   }, []);
+
+  // Highlight the section that is currently on screen.
+  useEffect(() => {
+    const io = new IntersectionObserver(
+      (entries) => entries.forEach((e) => e.isIntersecting && setActive(e.target.id)),
+      { rootMargin: "-45% 0px -50% 0px" }
+    );
+    ids.forEach((id) => {
+      const el = document.getElementById(id);
+      if (el) io.observe(el);
+    });
+    return () => io.disconnect();
+  }, []);
+
+  useEffect(() => {
+    if (!open) return;
+    const onKey = (e: KeyboardEvent) => e.key === "Escape" && setOpen(false);
+    document.addEventListener("keydown", onKey);
+    return () => document.removeEventListener("keydown", onKey);
+  }, [open]);
 
   return (
     <>
-      <Navbar activePage={activePage} onNavigate={handleNavigate} />
-      <main>
-        <Hero />
-        <Services />
-        {/* baqi components jaise pehle the */}
-      </main>
+      <header className={`nav${solid || open ? " solid" : ""}`}>
+        <div className="container">
+          <a href="#home" className="nav-logo" aria-label="Falestix home">
+            <Image src="/logo.png" alt="Falestix Tech Solutions" width={720} height={189} priority />
+          </a>
+          <nav className="nav-links" aria-label="Main">
+            {links.map((l) => (
+              <a key={l.id} href={`#${l.id}`} className={active === l.id ? "on" : ""}>
+                {l.label}
+              </a>
+            ))}
+            <a href="#contact" className="nav-cta">Contact us</a>
+          </nav>
+          <button className="burger" onClick={() => setOpen((o) => !o)} aria-label={open ? "Close menu" : "Open menu"} aria-expanded={open}>
+            {open ? <X size={22} /> : <Menu size={22} />}
+          </button>
+        </div>
+      </header>
+      <div className={`mnav${open ? " open" : ""}`} aria-hidden={!open}>
+        {links.map((l) => (
+          <a key={l.id} href={`#${l.id}`} className={active === l.id ? "on" : ""} tabIndex={open ? 0 : -1} onClick={() => setOpen(false)}>
+            {l.label}
+          </a>
+        ))}
+        <a href="#contact" className="nav-cta" tabIndex={open ? 0 : -1} onClick={() => setOpen(false)}>Contact us</a>
+      </div>
     </>
   );
 }

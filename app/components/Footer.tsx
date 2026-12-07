@@ -1,5 +1,6 @@
 import Image from "next/image";
-import { FacebookIcon, InstagramIcon, LinkedInIcon, WhatsAppIcon } from "./icons";
+import { Mail, MapPin, Phone } from "lucide-react";
+import { FacebookIcon, InstagramIcon, LinkedInIcon } from "./icons";
 
 const pages = [["home", "Home"], ["services", "Services"], ["projects", "Projects"], ["team", "Team"], ["about", "About us"], ["contact", "Contact"]];
 const services = ["Web Development", "App Development", "Flutter Apps", "WordPress", "Video Editing"];
@@ -13,12 +14,18 @@ const socials = [
 export default function Footer() {
   return (
     <>
+      <style>{`.f-contact{margin-top:18px;display:grid;gap:9px}.f-contact li{display:flex;gap:10px;align-items:flex-start;font-size:.9rem}.f-contact svg{flex-shrink:0;margin-top:3px;color:#ff7ab8}.f-contact a:hover{color:#fff}`}</style>
       <footer className="footer">
         <div className="container">
           <div className="f-grid">
             <div className="f-brand">
               <Image src="/logo.png" alt="Falestix Tech Solutions" width={720} height={189} />
-              <p>A USA-registered, creative and technology-driven studio specializing in modern digital experiences.</p>
+              <p>Falestix Technologies LLC, a USA-registered studio specializing in modern digital experiences.</p>
+              <ul className="f-contact">
+                <li><Mail size={16} /><a href="mailto:info@falestix.site">info@falestix.site</a></li>
+                <li><Phone size={16} /><a href="tel:+13155886160">+1 315 588 6160</a></li>
+                <li><MapPin size={16} />30 N Gould St, Ste R, Sheridan, WY 82801, USA</li>
+              </ul>
               <div className="socials">
                 {socials.map(({ Icon, href, label }) => (
                   <a key={label} href={href} target="_blank" rel="noopener noreferrer" aria-label={label}><Icon width={18} height={18} /></a>
@@ -35,12 +42,11 @@ export default function Footer() {
             </div>
           </div>
           <div className="f-bottom">
-            <span>© {new Date().getFullYear()} Falestix. All rights reserved.</span>
-            <span>Registered in the <em>United States</em></span>
+            <span>© {new Date().getFullYear()} Falestix Technologies LLC. All rights reserved.</span>
+            <span>Registered in <em>Wyoming, USA</em></span>
           </div>
         </div>
       </footer>
-      <a className="wa" href="https://wa.me/447988575388?text=Hello%20Falestix!%20I'd%20like%20to%20inquire%20about%20your%20services." target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp"><WhatsAppIcon width={28} height={28} /></a>
     </>
   );
 }
