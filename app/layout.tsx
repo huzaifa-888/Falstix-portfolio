@@ -1,3 +1,4 @@
+import  WhatsAppButton  from  "./components/WhatsAppButton";
 import type { Metadata, Viewport } from "next";
 import { Bricolage_Grotesque, Plus_Jakarta_Sans } from "next/font/google";
 import "./globals.css";
@@ -24,6 +25,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <span className="loader-bar" />
         </div>
         {children}
+        <WhatsAppButton  />
       </body>
     </html>
   );
