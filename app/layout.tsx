@@ -8,8 +8,25 @@ const head = Bricolage_Grotesque({ subsets: ["latin"], weight: ["500", "600", "7
 const body = Plus_Jakarta_Sans({ subsets: ["latin"], weight: ["400", "500", "600", "700"], display: "swap", variable: "--font-body" });
 
 export const metadata: Metadata = {
-  title: "Falestix — Websites, Apps & AI for growing businesses",
-  description: "Falestix is a digital studio building fast websites, mobile apps, video content, marketing and AI agents.",
+  metadataBase: new URL("https://www.falestix.site"),
+  title: {
+    default: "Falestix — Websites, Apps & AI for growing businesses",
+    template: "%s | Falestix",
+  },
+  description:
+    "Falestix Technologies LLC is a USA-registered studio building fast websites, mobile apps, video content, marketing and AI agents for growing businesses.",
+  alternates: { canonical: "/" },
+  openGraph: {
+    type: "website",
+    siteName: "Falestix",
+    url: "https://www.falestix.site",
+    title: "Falestix — Websites, Apps & AI for growing businesses",
+    description:
+      "Websites, mobile apps, video, marketing and AI agents — built by a USA-registered LLC with 30+ projects delivered.",
+    images: [{ url: "/logo.png" }],
+  },
+  twitter: { card: "summary_large_image" },
+  robots: { index: true, follow: true },
 };
 
 export const viewport: Viewport = { width: "device-width", initialScale: 1, themeColor: "#14111a" };
@@ -24,6 +41,27 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <img src="/logo.png" alt="" width={720} height={189} />
           <span className="loader-bar" />
         </div>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "Organization",
+              name: "Falestix Technologies LLC",
+              url: "https://www.falestix.site",
+              logo: "https://www.falestix.site/logo.png",
+              email: "info@falestix.site",
+              address: {
+                "@type": "PostalAddress",
+                streetAddress: "30 N Gould St, Ste R",
+                addressLocality: "Sheridan",
+                addressRegion: "WY",
+                postalCode: "82801",
+                addressCountry: "US",
+              },
+            }),
+          }}
+        />
         {children}
         <WhatsAppButton  />
       </body>
