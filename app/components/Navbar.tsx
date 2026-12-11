@@ -56,6 +56,7 @@ export default function Navbar() {
                 {l.label}
               </a>
             ))}
+            <a href="/blog">Blog</a>
             <a href="#contact" className="nav-cta">Contact us</a>
           </nav>
           <button className="burger" onClick={() => setOpen((o) => !o)} aria-label={open ? "Close menu" : "Open menu"} aria-expanded={open}>
@@ -69,6 +70,7 @@ export default function Navbar() {
             {l.label}
           </a>
         ))}
+          <a href="/blog" tabIndex={open ? 0 : -1} onClick={() => setOpen(false)}>Blog</a>
         <a href="#contact" className="nav-cta" tabIndex={open ? 0 : -1} onClick={() => setOpen(false)}>Contact us</a>
       </div>
     </>
