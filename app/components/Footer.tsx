@@ -35,6 +35,7 @@ export default function Footer() {
             <div className="f-col">
               <h4>Pages</h4>
               {pages.map(([id, label]) => <a key={id} href={`#${id}`}>{label}</a>)}
+              <a href="/blog">Blog</a>
             </div>
             <div className="f-col">
               <h4>Services</h4>
