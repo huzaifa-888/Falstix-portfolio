@@ -11,5 +11,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly",
       priority: 0.7,
     },
+    { url: `${BASE}/services/nextjs-web-development`, changeFrequency: "monthly", priority: 0.9 },
+    { url: `${BASE}/services/flutter-app-development`, changeFrequency: "monthly", priority: 0.9 },
+    { url: `${BASE}/services/ai-chatbot-development`, changeFrequency: "monthly", priority: 0.9 },
+    { url: `${BASE}/blog/how-much-does-a-nextjs-website-cost`, changeFrequency: "monthly", priority: 0.7 },
+    { url: `${BASE}/blog/how-to-hire-a-flutter-developer`, changeFrequency: "monthly", priority: 0.7 },
   ];
 }
