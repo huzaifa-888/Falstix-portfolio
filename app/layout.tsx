@@ -1,4 +1,5 @@
 import  WhatsAppButton  from  "./components/WhatsAppButton";
+import  Script  from  "next/script";
 import type { Metadata, Viewport } from "next";
 import { Bricolage_Grotesque, Plus_Jakarta_Sans } from "next/font/google";
 import "./globals.css";
@@ -64,6 +65,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         />
         {children}
         <WhatsAppButton  />
+        <Script  src="https://www.googletagmanager.com/gtag/js?id=G-HQ0ZGCGHCR"  strategy="afterInteractive"  />
+        <Script  id="google-analytics"  strategy="afterInteractive">{`window.dataLayer  =  window.dataLayer  ||  [];  function  gtag(){dataLayer.push(arguments);}  gtag('js',  new  Date());  gtag('config',  'G-HQ0ZGCGHCR');`}</Script>
       </body>
     </html>
   );
