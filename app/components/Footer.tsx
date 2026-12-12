@@ -40,6 +40,9 @@ export default function Footer() {
             <div className="f-col">
               <h4>Services</h4>
               {services.map((s) => <a key={s} href="#services">{s}</a>)}
+          <a href="/services/nextjs-web-development">Next.js Web Development</a>
+          <a href="/services/flutter-app-development">Flutter App Development</a>
+          <a href="/services/ai-chatbot-development">AI Chatbot Development</a>
             </div>
           </div>
           <div className="f-bottom">
