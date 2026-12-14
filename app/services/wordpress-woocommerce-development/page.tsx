@@ -4,10 +4,7 @@ export const metadata: Metadata = {
   title: "WordPress & WooCommerce Development for US Businesses",
   description:
     "Falestix Technologies LLC builds fast, secure WordPress websites and WooCommerce stores for US businesses — custom themes, plugins, payments and support. Get a free quote.",
-  alternates: {
-    canonical:
-      "https://www.falestix.site/services/wordpress-woocommerce-development",
-  },
+  alternates: { canonical: "https://www.falestix.site/services/wordpress-woocommerce-development" },
   openGraph: {
     title: "WordPress & WooCommerce Development for US Businesses | Falestix",
     description:
@@ -86,8 +83,6 @@ const serviceSchema = {
   name: "WordPress & WooCommerce Development",
   serviceType: "WordPress and WooCommerce development",
   url: "https://www.falestix.site/services/wordpress-woocommerce-development",
-  description:
-    "Falestix Technologies LLC builds fast, secure WordPress websites and WooCommerce stores for US businesses — custom themes, plugins, payments and support. Get a free quote.",
   provider: {
     "@type": "Organization",
     name: "Falestix Technologies LLC",
@@ -107,172 +102,66 @@ const faqSchema = {
   })),
 };
 
-const p = {
-  color: "rgba(255,255,255,.78)",
-  lineHeight: 1.75,
-  fontSize: 17,
-  margin: "0 0 18px",
-} as const;
-const h2 = {
-  fontSize: 30,
-  letterSpacing: "-.02em",
-  margin: "46px 0 16px",
-} as const;
+const p = { color: "#c7cbd1", lineHeight: 1.8, fontSize: 17 } as const;
+const h2 = { fontSize: 28, margin: "40px 0 14px", lineHeight: 1.25 } as const;
 
-export default function WordPressWooCommercePage() {
+function Cta() {
   return (
-    <main
-      style={{
-        maxWidth: 860,
-        margin: "0 auto",
-        padding: "150px 24px 90px",
-        color: "#fff",
-      }}
-    >
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
-      />
-      <p
-        style={{
-          color: "#ff2e7e",
-          fontWeight: 800,
-          letterSpacing: ".14em",
-          fontSize: 13,
-          marginBottom: 16,
-        }}
-      >
-        WORDPRESS &amp; WOOCOMMERCE DEVELOPMENT
-      </p>
-      <h1
-        style={{
-          fontSize: "clamp(36px,6vw,58px)",
-          lineHeight: 1.08,
-          letterSpacing: "-.03em",
-          margin: "0 0 22px",
-        }}
-      >
+    <div style={{ display: "flex", gap: 14, flexWrap: "wrap", margin: "28px 0" }}>
+      <a href={whatsapp} target="_blank" rel="noreferrer" style={{ background: "#16a34a", color: "#fff", padding: "13px 24px", borderRadius: 999, fontWeight: 700, textDecoration: "none" }}>
+        Chat on WhatsApp
+      </a>
+      <a href="mailto:info@falestix.site" style={{ border: "1px solid #555", color: "#fff", padding: "13px 24px", borderRadius: 999, fontWeight: 700, textDecoration: "none" }}>
+        Email info@falestix.site
+      </a>
+    </div>
+  );
+}
+
+export default function WordPressWooCommerceDevelopmentPage() {
+  return (
+    <main style={{ maxWidth: 760, margin: "0 auto", padding: "120px 24px 80px" }}>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
+      <h1 style={{ fontSize: "clamp(32px, 5vw, 48px)", lineHeight: 1.15, marginBottom: 20 }}>
         WordPress Websites and WooCommerce Stores That Are Easy to Run
       </h1>
       <p style={p}>
-        You should not need a developer every time you change a price or add a
-        product. Falestix Technologies LLC is a USA-registered studio (Wyoming)
-        with 30+ projects delivered across websites, mobile apps, and AI
-        solutions. We build fast, secure WordPress websites and WooCommerce
-        stores that you can manage yourself — and that customers can actually
-        find on Google.
+        You should not need a developer every time you change a price or add a product. Falestix Technologies LLC is a USA-registered studio (Wyoming) with 30+ projects delivered across websites, mobile apps, and AI solutions. We build fast, secure WordPress websites and WooCommerce stores that you can manage yourself — and that customers can actually find on Google.
       </p>
-      <div
-        style={{
-          display: "flex",
-          gap: 14,
-          flexWrap: "wrap",
-          margin: "28px 0 8px",
-        }}
-      >
-        <a
-          href={whatsapp}
-          target="_blank"
-          rel="noreferrer"
-          style={{
-            background: "#ff2e7e",
-            color: "#fff",
-            padding: "14px 26px",
-            borderRadius: 999,
-            fontWeight: 800,
-            textDecoration: "none",
-          }}
-        >
-          Get a free quote on WhatsApp
-        </a>
-        <a
-          href="mailto:info@falestix.site"
-          style={{
-            border: "1px solid rgba(255,255,255,.35)",
-            color: "#fff",
-            padding: "14px 26px",
-            borderRadius: 999,
-            fontWeight: 800,
-            textDecoration: "none",
-          }}
-        >
-          Email info@falestix.site
-        </a>
-      </div>
+      <Cta />
       {sections.map((s) => (
         <section key={s.h}>
           <h2 style={h2}>{s.h}</h2>
-          {s.body.map((b) => (
-            <p key={b} style={p}>
-              {b}
-            </p>
+          {s.body.map((t) => (
+            <p key={t} style={p}>{t}</p>
           ))}
           <ul style={{ ...p, paddingLeft: 22 }}>
-            {s.list.map((li) => (
-              <li key={li} style={{ marginBottom: 10 }}>
-                {li}
-              </li>
+            {s.list.map((t) => (
+              <li key={t} style={{ marginBottom: 10 }}>{t}</li>
             ))}
           </ul>
         </section>
       ))}
-      <section>
-        <h2 style={h2}>Also from Falestix</h2>
-        <p style={p}>
-          Need something beyond WordPress? Explore our{" "}
-          <a href="/services/nextjs-web-development" style={{ color: "#ff2e7e" }}>
-            Next.js web development
-          </a>
-          ,{" "}
-          <a
-            href="/services/flutter-app-development"
-            style={{ color: "#ff2e7e" }}
-          >
-            Flutter app development
-          </a>
-          , and{" "}
-          <a
-            href="/services/ai-chatbot-development"
-            style={{ color: "#ff2e7e" }}
-          >
-            AI chatbot development
-          </a>
-          . We also offer UI/UX design, video editing, and digital marketing, so
-          one team can handle your website, app, and growth.
-        </p>
-      </section>
+      <h2 style={h2}>Also from Falestix</h2>
+      <p style={p}>
+        Need something beyond WordPress? Explore our{" "}
+        <a href="/services/nextjs-web-development" style={{ color: "#fff", textDecoration: "underline" }}>Next.js web development</a>{", "}
+        <a href="/services/flutter-app-development" style={{ color: "#fff", textDecoration: "underline" }}>Flutter app development</a>{" "}
+        and{" "}
+        <a href="/services/ai-chatbot-development" style={{ color: "#fff", textDecoration: "underline" }}>AI chatbot development</a>{" "}
+        services, plus UI/UX design, video editing, and digital marketing.
+      </p>
       <h2 style={h2}>Frequently asked questions</h2>
       {faqs.map((f) => (
-        <div key={f.q} style={{ marginBottom: 24 }}>
-          <h3 style={{ fontSize: 20, margin: "0 0 8px" }}>{f.q}</h3>
+        <div key={f.q}>
+          <h3 style={{ fontSize: 20, margin: "26px 0 8px" }}>{f.q}</h3>
           <p style={p}>{f.a}</p>
         </div>
       ))}
       <h2 style={h2}>Ready for a website you can manage yourself?</h2>
-      <p style={p}>
-        Tell us about your project and we will reply with a no-obligation quote,
-        a clear scope, and a timeline in writing.
-      </p>
-      <a
-        href={whatsapp}
-        target="_blank"
-        rel="noreferrer"
-        style={{
-          display: "inline-block",
-          background: "#ff2e7e",
-          color: "#fff",
-          padding: "14px 26px",
-          borderRadius: 999,
-          fontWeight: 800,
-          textDecoration: "none",
-        }}
-      >
-        Start on WhatsApp
-      </a>
+      <p style={p}>Tell us about your project and get a clear, no-obligation quote.</p>
+      <Cta />
     </main>
   );
 }
