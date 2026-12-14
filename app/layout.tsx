@@ -17,6 +17,7 @@ export const metadata: Metadata = {
   description:
     "Falestix Technologies LLC is a USA-registered studio building fast websites, mobile apps, video content, marketing and AI agents for growing businesses.",
   alternates: { canonical: "/" },
+  icons:{icon:"/logo.png",shortcut:"/logo.png",apple:"/logo.png"},
   openGraph: {
     type: "website",
     siteName: "Falestix",
