@@ -43,6 +43,7 @@ export default function Footer() {
           <a href="/services/nextjs-web-development">Next.js Web Development</a>
           <a href="/services/flutter-app-development">Flutter App Development</a>
           <a href="/services/ai-chatbot-development">AI Chatbot Development</a>
+              <a href="/services/wordpress-woocommerce-development">WordPress & WooCommerce Development</a>
             </div>
           </div>
           <div className="f-bottom">
