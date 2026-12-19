@@ -17,6 +17,18 @@ export default function Home() {
         <Hero />
         <Services />
         <Projects />
+        <section id="falgrid" className="section dark">
+          <div className="container">
+            <div className="head" data-r>
+              <span className="eyebrow">Our platform</span>
+              <h2 className="h2">Falgrid — One Platform. Every Search. Smarter Growth.</h2>
+              <p className="lead">Falgrid by Falestix Technologies LLC is our all-in-one AI-powered Search Optimization Platform for SEO, AEO, GEO and Local SEO.</p>
+              <p style={{ marginTop: 28 }}>
+                <a className="btn btn-primary" href="https://app.falestix.site" target="_blank" rel="noopener noreferrer">Open Falgrid</a>
+              </p>
+            </div>
+          </div>
+        </section>
         <Team />
         <About />
         <Contact />
