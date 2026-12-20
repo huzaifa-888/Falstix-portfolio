@@ -17,5 +17,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE}/services/wordpress-woocommerce-development`, changeFrequency: "monthly", priority: 0.9 },
     { url: `${BASE}/blog/how-much-does-a-nextjs-website-cost`, changeFrequency: "monthly", priority: 0.7 },
     { url: `${BASE}/blog/how-to-hire-a-flutter-developer`, changeFrequency: "monthly", priority: 0.7 },
+    { url: `${BASE}/blog/ai-voice-agents-for-small-businesses`, changeFrequency: "monthly", priority: 0.7 },
   ];
 }
