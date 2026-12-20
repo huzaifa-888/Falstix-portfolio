@@ -82,6 +82,28 @@ export const posts: BlogPost[] = [
       "In the end, hire for process and communication, not just the hourly rate. Falestix Technologies LLC is a Wyoming-registered studio with 30+ projects delivered across websites, apps, and AI. Message us on WhatsApp or email info@falestix.site for a clear, written quote for your Flutter app.",
     ],
   },
+  {
+    slug: "ai-voice-agents-for-small-businesses",
+    title: "AI Voice Agents for Small Businesses: How to Stop Missing Calls After Hours",
+    date: "2026-12-20",
+    excerpt:
+      "Missed calls after hours mean missed customers. Here is how an AI voice agent answers, qualifies, and books callers for your small business — and what to check before you set one up.",
+    content: [
+      "For many small businesses, the phone is still where new customers arrive first. The problem is timing: calls come in while your team is with a customer, on another line, or after you have closed for the day. A caller who reaches voicemail often simply tries the next business on the list. An AI voice agent is built for exactly that gap — it answers your phone in a natural voice, handles the common questions, and makes sure every caller gets a useful next step instead of a dead end.",
+      "## What an AI voice agent actually does",
+      "An AI voice agent is software that holds a real spoken conversation over the phone. It greets the caller, listens to what they need, and responds based on information you provide about your business: your services, opening hours, service area, prices you choose to share, and how booking works. It can answer routine questions, collect the caller's name and number, book an appointment into your calendar, and send your team a summary of every call so nothing is lost. When a call needs a human — a complaint, a complex job, or anything outside its instructions — it can transfer the caller or take a message for a callback.",
+      "## Where it helps most",
+      "The clearest wins are after-hours and overflow calls. Evenings, weekends, and holidays are when owners are least available and when customers often plan their next purchase or repair. It also helps during your busiest hours, when staff cannot pick up without interrupting the customer in front of them. Businesses that live on appointments and enquiries — clinics, salons, home services, repair shops, restaurants taking reservations, and professional offices — usually feel the benefit first, because a single booked appointment can matter more than the cost of answering the call.",
+      "## What a good setup looks like",
+      "Start narrow. Give the agent one clear job first, such as answering after-hours calls and booking appointments, rather than asking it to handle everything on day one. Feed it accurate information: a short list of your services, hours, location, and the questions customers ask most, with the answers you want given. Decide the handover rules in advance — which calls transfer to a person, which take a message, and what details must be captured every time. Then test it yourself: call it, ask awkward questions, interrupt it, and check that the summaries reaching your team are clear. A voice agent is only as good as the information and rules behind it, so a careful setup matters more than clever technology.",
+      "## Questions to ask before you buy",
+      "Ask how the agent sounds with real callers, not just in a demo, and whether you can hear sample calls. Ask what happens when it does not know an answer — it should say so and offer a callback, never invent details about your business. Ask how bookings connect to the calendar or CRM you already use, and how call summaries reach your team: email, WhatsApp, or your existing system. Ask about call recording and consent rules where you operate, and make sure pricing is clear in writing, including what happens if call volume grows. Finally, ask who updates the agent when your hours, services, or prices change — stale information is the fastest way to lose a caller's trust.",
+      "## Voice agent, chatbot, or both?",
+      "A voice agent covers the phone; a chatbot covers your website and messaging apps. Many businesses need both, because customers choose the channel that suits them. If visitors browse your site at night and leave without contacting you, a chatbot that answers questions and captures leads can help — see our AI chatbot development service at /services/ai-chatbot-development. If the missed opportunity is the ringing phone, start with voice. The two can share the same business information and booking rules, so customers get consistent answers whichever way they reach you.",
+      "## Your next step",
+      "Before buying anything, look at your last month of missed calls: when they came in, and what they were likely worth. That tells you whether after-hours answering is a nice extra or a real leak in your business. Falestix Technologies LLC is a USA-registered studio with 15 clients and 30+ projects delivered across websites, apps, and AI. If you want an AI voice agent set up around your services, hours, and booking process, reach us through the contact section at falestix.site/#contact or email info@falestix.site, and we will map out a clear, written plan for your business.",
+    ],
+  },
 ];
 
 export function getPost(slug: string): BlogPost | undefined {
