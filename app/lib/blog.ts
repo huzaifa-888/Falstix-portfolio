@@ -162,6 +162,28 @@ export const posts: BlogPost[] = [
       "Want a WhatsApp chatbot for your business? Message us on WhatsApp or email info@falestix.site and tell us what your customers ask most. We will reply with a clear plan and a written quote.",
     ],
   },
+  {
+    slug: "n8n-automation-for-small-businesses",
+    title: "n8n Automation for Small Businesses: Connect Your Tools and Stop Copying Data by Hand",
+    date: "2026-12-22",
+    excerpt:
+      "Leads in one app, bookings in another, invoices in a third — and your team copying details between them. Here is how n8n automation connects your tools so routine work happens on its own.",
+    content: [
+      "Most small businesses do not have a software problem. They have a copying problem. A lead arrives through the website, someone retypes it into a spreadsheet, then into the CRM, then sends a message to the team, then remembers to follow up a day later — if they remember. Every manual step is a chance for a delay, a typo, or a lead that quietly goes cold. n8n automation is built for exactly this: it connects the tools you already use and moves information between them automatically, so your team spends its time on customers instead of data entry.",
+      "## What n8n actually is",
+      "n8n is a workflow automation platform. You build a workflow as a chain of steps: a trigger (something happens, such as a new form submission or a new booking) followed by actions (add the contact to your CRM, send a confirmation message, create a task, notify your team). Each step can pass information to the next, and you can add conditions — for example, route a high-value enquiry to a salesperson immediately and send a polite acknowledgement to everyone else. Because n8n can connect to a wide range of apps and also talk to almost any service through its API, it fits businesses whose tools were never designed to work together.",
+      "## Where it helps most",
+      "The clearest wins are repetitive handovers between systems. New website or WhatsApp leads can land in your CRM instantly with the full conversation attached, instead of waiting for someone to copy them over — pair that with a chatbot answering the first questions, as we covered at /blog/whatsapp-chatbots-for-small-businesses, and no enquiry sits unread. Bookings can create calendar events, send reminders, and update your records in one motion. Invoices, payment confirmations, review requests after a completed job, and weekly summary reports to the owner can all run on a schedule. If a task follows the same steps every time and starts with information already sitting in one of your tools, it is a candidate for automation.",
+      "## What a good setup looks like",
+      "Start with one workflow that hurts the most, not ten at once. Map the current manual process on paper first: where the information starts, who touches it, what decisions they make, and where it ends up. Then build the automated version to match, with clear rules for the exceptions — what happens if an email address is missing, a booking clashes, or a payment fails. Test it with real examples, including awkward ones, and make sure failures notify a person instead of failing silently. Keep a simple record of what each workflow does and which accounts it connects, so anyone on your team can understand it later. A small, reliable workflow that runs every day beats an ambitious one nobody trusts.",
+      "## Questions to ask before you build",
+      "Ask where the automation will run and who maintains it when an app changes its login or updates its interface — workflows need occasional attention, and you should know whose job that is. Ask how your customer data is stored and who can access the connected accounts, because an automation tool often holds keys to several of your systems at once. Ask what happens when a step fails: you want an alert and a clear way to retry, not a lead that disappears. Ask for the workflow to be documented in plain language, and make sure pricing is clear in writing, including hosting and any per-task or per-message platform fees. Finally, ask to see the workflow run with your own real data before it goes live.",
+      "## Automation, chatbot, or both?",
+      "Automation and AI assistants solve different halves of the same problem. A chatbot or voice agent handles the conversation with the customer; n8n handles everything that should happen afterwards — saving the lead, booking the appointment, alerting the team, and following up on time. Together they close the gap between a customer reaching out and your business actually responding. See our AI chatbot development service at /services/ai-chatbot-development for how the customer-facing side works, and think of automation as the plumbing behind it.",
+      "## Your next step",
+      "Before building anything, list the tasks your team repeats every week: copying leads, sending reminders, updating spreadsheets, chasing follow-ups. Pick the one that wastes the most time or loses the most customers, and automate that first. Falestix Technologies LLC is a USA-registered studio with 15 clients and 30+ projects delivered across websites, apps, and AI. If you want n8n automation set up around the tools your business already uses, reach us through the contact section at falestix.site/#contact or email info@falestix.site, and we will map out a clear, written plan for your business.",
+    ],
+  },
 ];
 
 export function getPost(slug: string): BlogPost | undefined {
