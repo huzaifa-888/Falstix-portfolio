@@ -24,5 +24,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.7,
     },
       { url: `${BASE}/blog/whatsapp-chatbot-for-small-businesses`, changeFrequency: "monthly", priority: 0.7 },
+    { url: `${BASE}/blog/n8n-automation-for-small-businesses`, changeFrequency: "monthly", priority: 0.7 },
   ];
 }
