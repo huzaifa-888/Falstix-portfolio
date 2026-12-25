@@ -206,6 +206,30 @@ export const posts: BlogPost[] = [
       "Before buying anything, look at last month honestly: how many enquiries waited more than a day for a reply, how many appointments were no-shows with no reminder sent, and how many quotes were never followed up. That is the leak automation fixes first. Falestix Technologies LLC is a USA-registered studio with 15 clients and 30+ projects delivered across websites, apps, and AI. If you want CRM and booking automation set up around your services, calendar, and customer channels, reach us through the contact section at falestix.site/#contact or email info@falestix.site, and we will map out a clear, written plan for your business.",
     ],
   },
+  {
+    slug: "why-your-business-website-is-not-bringing-enquiries",
+    title: "Why Your Business Website Is Not Bringing Enquiries (And How to Fix It)",
+    date: "2026-12-25",
+    excerpt:
+      "A good-looking website that brings no enquiries is usually failing on clarity, speed, trust, or the contact step itself. Here is a practical checklist to find the leak and fix it.",
+    content: [
+      "Many business owners have a website they are quietly disappointed with. It looks fine, it cost real money, and yet the phone does not ring and the inbox stays empty. The problem is rarely that the internet has no customers for you. More often, visitors arrive, cannot quickly tell whether you are right for them, and leave without a trace. The good news is that the causes are usually visible and fixable without rebuilding everything from scratch.",
+      "## 1. Visitors cannot tell what you do in five seconds",
+      "Open your home page and read only the headline. Does it say plainly what you offer, who it is for, and what happens next? Vague slogans about excellence and innovation feel polished but tell a first-time visitor nothing. A clear headline names the service and the customer, and one obvious button invites the next step — call, book, or request a quote. Every page should answer the same three questions: what is this, is it for me, and what do I do now.",
+      "## 2. The site is slow or awkward on a phone",
+      "Most customers will meet your business on a phone, often on an ordinary mobile connection. If pages take several seconds to appear, buttons are hard to tap, or text needs pinching and zooming, people give up before they ever reach your contact form. Test your own site on your phone, away from office Wi-Fi, and try to complete the exact action you want a customer to take. Modern frameworks such as Next.js, which our web development service at /services/nextjs-web-development is built on, keep pages fast and readable on every screen size — but the test that matters is your own thumb.",
+      "## 3. There is no proof you can be trusted",
+      "Visitors decide quickly whether a business looks real and established. Show who you are, where you work, and examples of real work. Name your services in detail instead of hiding behind one generic page, and keep contact details consistent everywhere. Honest proof — real projects, real team, real process — beats stock-photo polish. If a page makes a claim, it should also show the evidence behind it.",
+      "## 4. The contact step asks for too much, or breaks silently",
+      "A long form with ten required fields will lose people who would happily have sent a short message. Ask only for what you need to reply: name, contact detail, and what they need. Offer more than one route — a form, a phone number, and a messaging option — because customers choose the channel they trust. Then test every route yourself each month. Enquiries lost to a broken form or an unmonitored inbox are the most expensive kind, because you never even know they happened. Pairing your site with the follow-up discipline we described at /blog/crm-booking-automation-for-small-businesses makes sure every enquiry that does arrive is captured and answered on time.",
+      "## 5. Nobody can find the site in the first place",
+      "A website nobody visits cannot bring enquiries. Each service you offer deserves its own page with a clear title and description, written around the words customers actually search for, and your pages should link to each other so visitors and search engines can follow the structure. Keep the basics healthy: a sitemap, sensible page titles, and content that answers real questions — like the articles on this blog. Search visibility is built steadily, page by useful page, not bought in one burst.",
+      "## Website, online store, or app?",
+      "Not every business needs all three. A fast, clear website is the foundation for most service businesses. If you sell products, an online store with secure checkout and easy product management matters more than extra design flair, as our WordPress and WooCommerce service at /services/wordpress-woocommerce-development explains. A mobile app earns its place when customers return often and need something a website cannot do well. Choosing the smallest thing that solves the real problem keeps your budget working instead of decorating.",
+      "## Your next step",
+      "This week, run three quick checks: read your home page headline out loud, complete your own contact form on your phone, and search for your main service the way a customer would. Whatever frustrates you in those five minutes is frustrating your customers too. Falestix Technologies LLC is a USA-registered studio with 15 clients and 30+ projects delivered across websites, apps, and AI. If you want your website reviewed and fixed with a clear, written plan, reach us through the contact section at falestix.site/#contact or email info@falestix.site.",
+    ],
+  },
 ];
 
 export function getPost(slug: string): BlogPost | undefined {
