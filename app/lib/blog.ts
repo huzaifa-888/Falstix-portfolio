@@ -230,7 +230,32 @@ export const posts: BlogPost[] = [
       "This week, run three quick checks: read your home page headline out loud, complete your own contact form on your phone, and search for your main service the way a customer would. Whatever frustrates you in those five minutes is frustrating your customers too. Falestix Technologies LLC is a USA-registered studio with 15 clients and 30+ projects delivered across websites, apps, and AI. If you want your website reviewed and fixed with a clear, written plan, reach us through the contact section at falestix.site/#contact or email info@falestix.site.",
     ],
   },
+  {
+    slug: "google-business-profile-local-seo-guide",
+    title: "Google Business Profile and Local SEO: How Nearby Customers Find and Choose You",
+    date: "2026-12-26",
+    excerpt:
+      "When someone nearby searches for what you sell, your Google Business Profile is often the first thing they see. Here is how to set it up properly, keep it accurate, and turn local searches into calls and visits.",
+    content: [
+      "Think about how you find a local service yourself. You search on Google or Maps, glance at the top few businesses, check their ratings, photos, and opening hours, and call the one that looks most trustworthy. Your customers do exactly the same. For most local businesses, that shortlist is decided by the Google Business Profile — the listing with your name, address, hours, photos, and reviews — long before anyone visits your website. Local SEO is simply the work of making that profile complete, accurate, and convincing.",
+      "## 1. Claim your profile and get the basics exactly right",
+      "Start by claiming and verifying your Google Business Profile, then fill in every field: correct business name, primary category, address or service area, phone number, website, and opening hours including holidays. Choose the category that matches what customers actually search for, not the broadest label available. Small errors cost real enquiries — a wrong phone number, outdated hours, or a pin in the wrong place sends ready customers to a competitor. Check the details the way a stranger would, on your phone, in Google Maps.",
+      "## 2. Describe your services the way customers search",
+      "List each service separately with a short, plain description, and add the areas you serve. Customers search for specific needs — the exact repair, treatment, or product — so a profile that names those services stands a better chance of appearing for those searches than one generic line about quality and excellence. Keep the wording honest and specific: what you do, who it is for, and anything a customer should know before calling.",
+      "## 3. Photos and reviews do the persuading",
+      "Real photos of your premises, team, and finished work tell customers you are a genuine, active business. Add clear, recent photos and refresh them as things change. Reviews matter just as much: ask happy customers, politely and at the right moment, to leave one, and reply to every review — thanking people for kind words and responding calmly and helpfully to criticism. Never buy reviews or invent them; fake reviews can get a profile suspended and destroy the trust you are trying to build.",
+      "## 4. Keep the profile alive, not just created",
+      "A profile set up once and forgotten slowly goes stale. Post short updates when you add a service, change hours, or run a genuine offer. Answer the questions customers ask on your listing. Check monthly that your hours, phone number, and services are still correct, especially after any change in the business. Google and customers both favour businesses that look active and cared for.",
+      "## 5. Make the next step effortless",
+      "Being found is only half the job; the customer still has to reach you. Make sure the call button dials a number someone actually answers, the website link opens a fast page that works on a phone, and messages get a prompt reply. If enquiries arrive after hours, the follow-up discipline we described at /blog/crm-booking-automation-for-small-businesses helps make sure none of them go cold, and a clear website — see /blog/why-your-business-website-is-not-bringing-enquiries — turns profile visitors into enquiries instead of dead ends.",
+      "## Where Falgrid fits in",
+      "Keeping a Google Business Profile accurate and active takes steady attention that busy owners rarely have spare. Falgrid, our tool at app.falestix.site, is built to help with Google Business Profile and local SEO management, so your listing stays complete, consistent, and up to date without manual checking every week. It focuses on that local presence — the profile nearby customers actually see first.",
+      "## Your next step",
+      "This week, search for your main service plus your town or area, exactly as a customer would, and look at your profile with fresh eyes: is every detail correct, do the photos look real and recent, and would you call this business? Fix the gaps you find, then ask your next few happy customers for a review. Falestix Technologies LLC is a USA-registered studio with 15 clients and 30+ projects delivered across websites, apps, and AI. If you want help with your Google Business Profile and local presence, reach us through the contact section at falestix.site/#contact or email info@falestix.site.",
+    ],
+  },
 ];
+
 
 export function getPost(slug: string): BlogPost | undefined {
   return posts.find((post) => post.slug === slug);
