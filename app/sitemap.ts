@@ -28,5 +28,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
       { url: `${BASE}/blog/crm-booking-automation-for-small-businesses`, changeFrequency: "monthly", priority: 0.7 },
       { url: `${BASE}/blog/why-your-business-website-is-not-bringing-enquiries`, changeFrequency: "monthly", priority: 0.7 },
       { url: `${BASE}/blog/google-business-profile-local-seo-guide`, changeFrequency: "monthly", priority: 0.7 },
+      { url: `${BASE}/blog/ai-voice-agent-missed-calls-booking`, changeFrequency: "monthly", priority: 0.7 },
   ];
 }
