@@ -4,6 +4,7 @@ import { posts } from "../lib/blog";
 
 export const metadata: Metadata = {
   title: "Blog",
+  alternates: { canonical: "/blog" },
   description:
     "Articles from Falestix on building websites, apps and AI solutions for growing businesses.",
 };
