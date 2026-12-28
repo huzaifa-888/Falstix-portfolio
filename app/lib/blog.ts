@@ -276,6 +276,26 @@ export const posts: BlogPost[] = [
       "Check your phone log for the last week and count the missed calls honestly — each one was a customer trying to give you work. Falestix Technologies LLC is a USA-registered studio with 15 clients and 30+ projects delivered across websites, apps, and AI. If you want an AI voice agent that answers, books, and follows up for your business, see /services/ai-chatbot-development or reach us through the contact section at falestix.site/#contact or email info@falestix.site.",
     ],
   },
+  {
+    slug: "website-seo-aeo-geo-ai-search-guide",
+    title: "Website SEO, AEO and GEO: How Customers Find You on Google and AI Search",
+    date: "2026-12-28",
+    excerpt:
+      "Customers now search on Google and ask AI tools for recommendations. Here is how website SEO, AEO and GEO work together — and how to check where your business stands for free.",
+    content: [
+      "For years, being found online meant one thing: ranking on Google. That still matters, but it is no longer the whole picture. Customers now also ask AI tools questions like which local business they should call, and those tools answer with a short list of names. If your website and Google Business Profile are not clear, complete and consistent, you can be invisible in both places — even if your service is excellent.",
+      "## SEO, AEO and GEO in plain words",
+      "SEO (search engine optimization) is the foundation: fast pages, clear service pages, helpful articles, correct titles and descriptions, and a sitemap so search engines can find everything. AEO (answer engine optimization) is about answering real customer questions directly and clearly on your pages, so your business can be picked as the answer. GEO (generative engine optimization) is the same idea for AI-generated answers: structured, factual, consistent information about who you are, what you offer and where you serve, so AI tools can understand and mention you correctly. None of these replace good service — they make good service findable.",
+      "## Start with the basics most businesses miss",
+      "Before anything advanced, check the basics. Does every service you offer have its own clear page? Do your page titles say what you do and who it is for? Is your business name, phone number and service area identical on your website and your Google Business Profile? Are your opening hours current? If your website is not bringing enquiries, the reasons are usually practical ones like these — we covered them in /blog/why-your-business-website-is-not-bringing-enquiries, and the local side in /blog/google-business-profile-local-seo-guide.",
+      "## One system for your profile and your website",
+      "Falgrid, our own search-optimization software at app.falestix.site, now covers both sides together: Google Business Profile and Local SEO, plus Website SEO, AEO and GEO. Plans are simple and public: GBP Standard is $59/mo and GBP Premium is $70/mo; Website SEO Standard is $120/mo and Website Premium is $190/mo; if you want both, Bundle Standard is $169/mo and Bundle Premium is $250/mo. Annual plans get 30% off. There are no ranking guarantees — nobody honest can promise those — just steady, visible work on the things that actually decide whether customers find you.",
+      "## Check where you stand first — free",
+      "You do not need to guess. Start with a free Google Business Profile audit at app.falestix.site: it shows how your profile looks to nearby customers and where the obvious gaps are. Then look at your website with the same eyes: clear services, real answers to customer questions, fast loading, and one obvious way to contact you. Fixing the clear gaps first is almost always better value than chasing tricks.",
+      "## Your next step",
+      "Falestix Technologies LLC is a USA-registered studio with 15 clients and 30+ projects delivered across websites, apps and AI. If your website itself needs work, see /services/nextjs-web-development. To check your visibility, run the free audit at app.falestix.site, or reach us through the contact section at falestix.site/#contact or email info@falestix.site and we will tell you honestly what we would fix first.",
+    ],
+  },
 ];
 
 export function getPost(slug: string): BlogPost | undefined {
