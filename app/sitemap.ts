@@ -33,4 +33,3 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE}/blog/custom-lms-development-guide-for-us-businesses`, changeFrequency: "monthly", priority: 0.7 },
   ];
 }
-}
