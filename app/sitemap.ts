@@ -30,5 +30,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       { url: `${BASE}/blog/google-business-profile-local-seo-guide`, changeFrequency: "monthly", priority: 0.7 },
       { url: `${BASE}/blog/ai-voice-agent-missed-calls-booking`, changeFrequency: "monthly", priority: 0.7 },
       { url: `${BASE}/blog/website-seo-aeo-geo-ai-search-guide`, changeFrequency: "monthly", priority: 0.7 },
+    { url: `${BASE}/blog/custom-lms-development-guide-for-us-businesses`, changeFrequency: "monthly", priority: 0.7 },
   ];
+}
 }
