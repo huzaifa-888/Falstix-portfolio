@@ -339,6 +339,28 @@ export const posts: BlogPost[] = [
       "Planning an LMS for your business? Email info@falestix.site or message us on WhatsApp with who your learners are and what they need to complete. We will reply with a clear plan, an honest view on custom versus ready-made, and a written quote.",
     ],
   },
+  {
+    slug: "geo-grid-ranking-local-seo-guide",
+    title: "Geo-Grid Ranking: See Where Your Business Really Ranks Across Your City",
+    date: "2026-12-29",
+    excerpt:
+      "Ranking first outside your own door does not mean ranking first across town. Here is how geo-grid ranking shows where nearby customers actually see your business on Google Maps.",
+    content: [
+      "Search for your own business on Google Maps and you will probably see yourself near the top. That feels reassuring, but it can be misleading. Google shows local results based on where the searcher is standing, so a customer two neighborhoods away may see a completely different list — with your competitors first and your business nowhere in sight. Geo-grid ranking is how you see that full picture instead of guessing from one search.",
+      "## What a geo-grid actually shows",
+      "A geo-grid check runs your key search terms from many points spread across your service area and maps your position at each point. Instead of one number, you get a map: strong near your location, weaker at the edges, and sometimes invisible in areas you thought you covered. That pattern tells you where customers can find you today, where they cannot, and where the real opportunity is. It is the difference between thinking you rank and knowing where you rank.",
+      "## Why rankings change from street to street",
+      "Local rankings move because Google weighs distance, relevance and prominence together. A business closer to the searcher often wins even with a weaker profile, while a complete, well-reviewed profile can hold its position further away. Your categories, services, photos, reviews and opening hours all feed that decision, which is why the basics in our guide at /blog/google-business-profile-local-seo-guide matter before anything advanced. A geo-grid simply makes the result visible, area by area.",
+      "## How to use the map, not just admire it",
+      "Start with the searches your customers actually make — your main service plus your city or neighborhood. Look for three things: areas where you are in the top three and should protect that position, areas where you sit just outside the top three and a stronger profile could move you in, and areas where you do not appear at all. Then fix causes, not symptoms: complete your services, keep hours accurate, ask happy customers for honest reviews and reply to them, and make sure your website says the same things your profile does. Our article at /blog/website-seo-aeo-geo-ai-search-guide explains how the website side supports this.",
+      "## Track it with Falgrid",
+      "Falgrid, our search-optimization software at app.falestix.site, brings Google Business Profile and Local SEO together with Website SEO, AEO and GEO in one place, so you can watch visibility instead of guessing. Plans are public and simple: GBP Standard is $59/mo and GBP Premium is $70/mo; Website SEO Standard is $120/mo and Website Premium is $190/mo; Bundle Standard is $169/mo and Bundle Premium is $250/mo, with 30% off annual plans. No honest tool can guarantee a ranking — what steady tracking does is show you exactly where work is needed and whether it is paying off.",
+      "## Start with a free check",
+      "You do not need to guess where you stand. Run the free Google Business Profile audit at app.falestix.site to see how your profile looks to nearby customers and where the obvious gaps are. If your website itself needs work so it supports your local presence, see /services/nextjs-web-development.",
+      "## Your next step",
+      "Falestix Technologies LLC is a USA-registered studio with 15 clients and 30+ projects delivered across websites, apps and AI. Run the free audit at app.falestix.site, or reach us through falestix.site/#contact or info@falestix.site and we will tell you honestly what we would fix first.",
+    ],
+  },
 ];
 
 export function getPost(slug: string): BlogPost | undefined {
