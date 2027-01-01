@@ -405,6 +405,28 @@ export const posts: BlogPost[] = [
       "Falestix Technologies LLC is a USA-registered studio with 15 clients and 30+ projects delivered across websites, apps and AI. If reviews, local visibility, or slow follow-up are costing you customers, reach us through falestix.site/#contact or info@falestix.site and we will tell you honestly what we would fix first.",
     ],
   },
+  {
+    slug: "ai-chatbots-for-business-websites",
+    title: "AI Chatbots for Business Websites: Turn Visitors Into Booked Calls",
+    date: "2027-01-01",
+    excerpt:
+      "Most website visitors leave without contacting you because their question comes at the wrong moment. Here is how an AI chatbot on your website answers instantly, qualifies the enquiry, and books the call.",
+    content: [
+      "A visitor lands on your website at 9pm, likes what they see, and has one simple question before they commit: do you cover my area, what does it roughly cost, or can you fit me in this week? If nobody answers, they do not wait until morning. They go back to Google and choose the next business. An AI chatbot on your website exists for exactly that moment — it answers the common questions instantly, in your business's voice, and turns a passing visit into a real enquiry.",
+      "## Answer the questions that block the enquiry",
+      "Every business has the same short list of questions that decide whether someone contacts them: services offered, areas covered, opening hours, rough pricing guidance, and how booking works. A well-built website chatbot is trained on your actual business information, so its answers match what your team would say. It should be honest about what it does not know and offer a human handover instead of guessing. If your website itself is unclear or slow, fix that first — our checklist at /blog/why-your-business-website-is-not-bringing-enquiries shows where enquiries usually leak.",
+      "## Qualify before the call, not during it",
+      "A chatbot earns its keep when it asks the two or three questions your team always asks anyway: what service do you need, where are you located, and when do you need it? The answers arrive with the enquiry, so your first call starts informed instead of starting from zero. For visitors who prefer messaging, the same approach works on WhatsApp — see /blog/whatsapp-chatbots-for-small-businesses — and for callers, an AI voice agent covers the phone side at /blog/ai-voice-agent-missed-calls-booking.",
+      "## Book the appointment while interest is warm",
+      "The strongest setup connects the chat to your calendar or CRM, so a qualified visitor can book a call or appointment on the spot instead of leaving a message and cooling off. Confirmation and reminder messages then reduce no-shows, and every enquiry is logged in one place rather than scattered across inboxes. That follow-up discipline is the same system we describe in /blog/crm-booking-automation-for-small-businesses. Our AI chatbot development service is at /services/ai-chatbot-development if you want this built for your business.",
+      "## Make sure customers can find you first",
+      "A chatbot converts visitors, but customers still have to find your website. That is where Falgrid, our search-optimization software at app.falestix.site, helps: it brings Google Business Profile and Local SEO together with Website SEO, AEO and GEO, so nearby customers and AI search tools can actually discover you. Plans are public and simple: GBP Standard is $59/mo and GBP Premium is $70/mo; Website SEO Standard is $120/mo and Website Premium is $190/mo; Bundle Standard is $169/mo and Bundle Premium is $250/mo, with 30% off annual plans. No honest tool guarantees rankings — steady tracking simply shows where visibility is weak and whether your fixes are working.",
+      "## Start with a free check",
+      "Before spending anything, run the free Google Business Profile audit at app.falestix.site to see how your business looks to nearby customers today and where the obvious gaps are. It takes a few minutes and gives you a clear list of what to fix first — visibility, reviews, or the contact step itself.",
+      "## Your next step",
+      "Falestix Technologies LLC is a USA-registered studio with 15 clients and 30+ projects delivered across websites, apps and AI. If website visitors are leaving without enquiring, reach us through falestix.site/#contact or info@falestix.site and we will tell you honestly what we would fix first.",
+    ],
+  },
 ];
 
 export function getPost(slug: string): BlogPost | undefined {
