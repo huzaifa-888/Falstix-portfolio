@@ -34,5 +34,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
           { url: `${BASE}/blog/geo-grid-ranking-local-seo-guide`, changeFrequency: "monthly", priority: 0.7 },
     { url: `${BASE}/blog/ecommerce-automation-for-small-businesses`, changeFrequency: "monthly", priority: 0.7 },
       { url: `${BASE}/blog/google-review-management-for-local-businesses`, changeFrequency: "monthly", priority: 0.7 },
+    { url: `${BASE}/blog/ai-chatbots-for-business-websites`, changeFrequency: "monthly", priority: 0.7 },
   ];
 }
