@@ -427,6 +427,30 @@ export const posts: BlogPost[] = [
       "Falestix Technologies LLC is a USA-registered studio with 15 clients and 30+ projects delivered across websites, apps and AI. If website visitors are leaving without enquiring, reach us through falestix.site/#contact or info@falestix.site and we will tell you honestly what we would fix first.",
     ],
   },
+  {
+    slug: "local-seo-software-for-small-businesses",
+    title: "Local SEO Software for Small Businesses: What to Track and Why It Matters",
+    date: "2027-01-02",
+    excerpt:
+      "Ranking first outside your own door does not mean nearby customers see you. Here is what local SEO software should track — profile health, geo-grid rankings, reviews, and website visibility — so fixes are based on evidence, not guesses.",
+    content: [
+      "Most local businesses check their Google ranking the same way: search for their main service, see themselves near the top, and assume nearby customers see the same thing. They usually do not. Local results change street by street, and a business can be visible in one neighbourhood and invisible two miles away. Local SEO software exists to replace that guesswork with a clear picture of where you actually show up, what is holding you back, and whether your fixes are working.",
+      "## Track rankings where customers actually search",
+      "A single ranking number hides more than it reveals. What matters is how your business appears across the areas you serve — which is why geo-grid tracking, checking your position at points across your city, gives a far more honest view. We explain the idea in detail at /blog/geo-grid-ranking-local-seo-guide. When the grid shows weak spots, you know exactly which areas need attention instead of spending effort everywhere at once.",
+      "## Keep your Google Business Profile accurate and complete",
+      "For most local searches, your Google Business Profile is the first thing a customer sees — before your website. Wrong hours, missing services, an outdated phone number, or thin categories quietly cost calls every week. Good local SEO software keeps an eye on profile completeness and consistency so small errors get caught early. Our setup checklist at /blog/google-business-profile-local-seo-guide walks through the basics worth fixing first.",
+      "## Watch reviews like a business owner, not a bystander",
+      "Reviews are often the last thing a nearby customer checks before calling, and unanswered reviews — good or bad — send a signal either way. Software that surfaces new reviews promptly helps you respond while the experience is fresh and spot patterns, like repeated complaints about wait times, before they become your reputation. The honest way to earn and answer reviews is covered at /blog/google-review-management-for-local-businesses — no fake reviews, ever.",
+      "## Do not forget your website and AI search",
+      "Local visibility no longer stops at Google Maps. Customers also search your website directly and increasingly ask AI tools for recommendations, so website SEO, AEO and GEO matter alongside your profile. Our guide at /blog/website-seo-aeo-geo-ai-search-guide explains how those pieces fit together, and if your site itself is leaking enquiries, start with /blog/why-your-business-website-is-not-bringing-enquiries. Our web development service is at /services/nextjs-web-development if the site needs rebuilding properly.",
+      "## One place to see it all: Falgrid",
+      "Falgrid, our search-optimization software at app.falestix.site, brings Google Business Profile and Local SEO together with Website SEO, AEO and GEO in one place, so you are not juggling separate tools for maps, reviews, and your website. Plans are public and simple: GBP Standard is $59/mo and GBP Premium is $70/mo; Website SEO Standard is $120/mo and Website Premium is $190/mo; Bundle Standard is $169/mo and Bundle Premium is $250/mo, with 30% off annual plans. No honest tool guarantees rankings — steady tracking simply shows where visibility is weak and whether your work is moving it.",
+      "## Start with a free check",
+      "Before spending anything, run the free Google Business Profile audit at app.falestix.site to see how your business looks to nearby customers today and where the obvious gaps are. It takes a few minutes and gives you a clear list of what to fix first — visibility, reviews, or the contact step itself.",
+      "## Your next step",
+      "Falestix Technologies LLC is a USA-registered studio with 15 clients and 30+ projects delivered across websites, apps and AI. If nearby customers cannot find you, reach us through falestix.site/#contact or info@falestix.site and we will tell you honestly what we would fix first.",
+    ],
+  },
 ];
 
 export function getPost(slug: string): BlogPost | undefined {
